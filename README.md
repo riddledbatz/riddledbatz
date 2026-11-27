@@ -3,6 +3,7 @@
 
 <img src="https://github.com/user-attachments/assets/0e223d33-5333-40df-96cc-3b688c61b8e2" align="left" width="350" alt="Alt text">
 
+                                🎄      decorate my [tree](https://decomytree.net/t/WKDSpZ) !!
 
   　　 　 　　  ![](https://komarev.com/ghpvc/?username=riddledbatz&color=7c9528&label=amateur%20riddles%2008&base=467)
 
